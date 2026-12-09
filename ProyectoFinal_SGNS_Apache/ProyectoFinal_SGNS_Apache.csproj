@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SGNS.Servicios/SGNS.Servicios.csproj" />
+    <ProjectReference Include="../SGNS.Datos/SGNS.Datos.csproj" />
+    <None Update="Archivos/Ejemplos/*.csv" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Form1.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Form1.Designer.cs"><DependentUpon>Form1.cs</DependentUpon></Compile>
+    <Compile Update="Presentacion/PapeleriaForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Presentacion/PapeleriaForm.Designer.cs"><DependentUpon>PapeleriaForm.cs</DependentUpon></Compile>
+    <Compile Update="Presentacion/OrdenesForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Presentacion/OrdenesForm.Designer.cs"><DependentUpon>OrdenesForm.cs</DependentUpon></Compile>
+    <Compile Update="Presentacion/ClientesForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Presentacion/ClientesForm.Designer.cs"><DependentUpon>ClientesForm.cs</DependentUpon></Compile>
+    <Compile Update="Presentacion/CsvForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Presentacion/CsvForm.Designer.cs"><DependentUpon>CsvForm.cs</DependentUpon></Compile>
+  </ItemGroup>
+</Project>
