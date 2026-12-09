@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="ProyectoFinal_SGNS_Apache/ProyectoFinal_SGNS_Apache.csproj" />
+  <Project Path="SGNS.Dominio/SGNS.Dominio.csproj" />
+  <Project Path="SGNS.Respaldos/SGNS.Respaldos.csproj" />
+  <Project Path="SGNS.Servicios/SGNS.Servicios.csproj" />
+  <Project Path="SGNS.Datos/SGNS.Datos.csproj" />
+  <Project Path="SGNS.Verificaciones/SGNS.Verificaciones.csproj" />
+  <Project Path="SGNS.Pruebas/SGNS.Pruebas.csproj" />
+</Solution>

@@ -1,0 +1,11 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.tmp
+*.mdf
+*.ldf
+*.bak
+TestResults/
+Entrega/
