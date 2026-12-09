@@ -1,0 +1,4 @@
+Codigo,Nombre,Precio,Existencia,Ubicacion,EsServicio
+VAL001,Cuaderno,25.50,8,A1,false
+MAL001,Tijeras,incorrecto,4,A2,false
+VAL002,Copia,1.50,0,Mostrador,true
