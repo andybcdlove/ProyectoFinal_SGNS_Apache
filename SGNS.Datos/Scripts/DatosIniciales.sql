@@ -1,0 +1,41 @@
+-- carga el catálogo inicial solo si todavía no tiene registros
+IF NOT EXISTS (SELECT 1 FROM dbo.Articulos) BEGIN
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334450',34.00,N'P1',N'Lápiz Adhesivo Dixon 8g',12.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334451',106.00,N'P1',N'Lápiz de Grafito HB No. 2 Mirado',7.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334452',83.00,N'P1',N'Goma de Borrar Pelikan WS30',8.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334453',26.00,N'P3',N'Sacapuntas Metálico Maped 1 Orificio',15.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334454',18.00,N'P4',N'Colores Norma Caja con 12 piezas',85.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334455',41.00,N'P1',N'Marcatextos Pelikan Textmarker Amarillo',14.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334456',11.00,N'P4',N'Plumones Crayola Lavables 10 pzas',95.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334457',23.00,N'P1',N'Corrector en Cinta Paper Mate Dry',30.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334458',10.00,N'P3',N'Juego de Geometría Maped Flex 5 pzas',65.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334459',16.00,N'P3',N'Compás de Precisión Pelikan',45.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334460',48.00,N'P5',N'Paquete Hojas Blancas Scribe Carta 500h',120.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334461',191.00,N'P5',N'Cartulina Blanca Escolar',6.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334462',96.00,N'P5',N'Papel Cascarón Octavo de Hoja',10.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334463',140.00,N'P2',N'Fólder Tamaño Carta Beige Kraft',3.50,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334464',292.00,N'P2',N'Sobre Amarillo Manila Tamaño Oficio',4.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334465',29.00,N'P4',N'Cinta Adhesiva Transparente Tuk',18.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334466',8.00,N'P3',N'Engrapadora Pilot de Media Tira',75.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334467',36.00,N'P3',N'Grapas Pilot Caja con 1000 pzas',25.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334468',6.00,N'P3',N'Perforadora Barrilito 2 Orificios',90.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334469',44.00,N'P1',N'Clips Estándar Barrilito Caja c/100',15.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334470',26.00,N'P1',N'Marcador Magistral para Pizarrón Negro',22.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334471',56.00,N'P4',N'Pintura Acrílica Vinci 25ml',18.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334472',74.00,N'P4',N'Pincel Escolar Vinci Cerda Natural #4',12.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334473',39.00,N'P4',N'Plastilina Escolar Barrita Crayola',25.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501122334474',68.00,N'P2',N'Cuaderno Profesional Norma Raya 100h',45.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7509876543211',94.00,N'P2',N'Cuaderno Scribe Cuadro Chico 100h',28.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'1202569852952',44.00,N'P1',N'Pluma Bic Mediano Negro 1 pza',5.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7505554443322',6.00,N'P1',N'Calculadora Básica Casio',150.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'7501234567890',11.50,N'P3',N'Tijeras Escolares Barrilito',35.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'8001122334455',19.00,N'P4',N'Pegamento en Barra Pritt 40g',42.00,0);
+INSERT INTO dbo.Articulos (Codigo,Existencia,Ubicacion,Nombre,Precio,EsServicio) VALUES (N'COPIA-BN',0,N'Mostrador',N'Copia blanco y negro',1.50,1),(N'ENGARGOLADO',0,N'Mostrador',N'Engargolado',35,1),(N'ENMICADO',0,N'Mostrador',N'Enmicado',20,1);
+END;
+IF NOT EXISTS (SELECT 1 FROM dbo.Empleados) BEGIN
+INSERT INTO dbo.Empleados (Nombre,Puesto) VALUES (N'Carlos Pérez',N'Gerente');
+INSERT INTO dbo.Empleados (Nombre,Puesto) VALUES (N'Laura García',N'Cajero');
+INSERT INTO dbo.Empleados (Nombre,Puesto) VALUES (N'Ana López',N'Mostrador');
+INSERT INTO dbo.Empleados (Nombre,Puesto) VALUES (N'Luis Hernández',N'Mostrador');
+INSERT INTO dbo.Empleados (Nombre,Puesto) VALUES (N'Sofía Martínez',N'Mostrador');
+END;
